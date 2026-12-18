@@ -1,6 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-pairs">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # js-pairs
 
-[![github action status](https://github.com/hexlet-components/js-pairs/workflows/Node%20CI/badge.svg)](https://github.com/hexlet-components/js-pairs/actions)
+[![CI](https://github.com/hexlet-components/js-pairs/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/js-pairs/actions/workflows/nodeci.yml)
+[![Check](https://github.com/hexlet-components/js-pairs/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/js-pairs/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-pairs), образовательного проекта.
 
 ## Зачем это нужно
 
@@ -51,9 +65,3 @@ For more information, see the [Full Documentation](https://github.com/hexlet-com
 - `npm run lint` &mdash; ESLint (JS + TS)
 - `npm run typecheck` &mdash; strict TypeScript diagnostics
 - `npm run build` &mdash; emit ESM artifacts to `dist/`
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=js-pairs)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=js-pairs).
