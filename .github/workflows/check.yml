@@ -50,7 +50,7 @@ jobs:
           commitlint --from "$FROM" --to "$TO"
 
       - name: Secrets
-        run: betterleaks git --log-opts="$FROM..$TO" --no-banner .
+        run: betterleaks git --revision="$FROM..$TO" --no-banner .
         env:
           FROM: ${{ github.event.pull_request.base.sha || github.event.before }}
           TO: ${{ github.event.pull_request.head.sha || github.sha }}
